@@ -15,6 +15,6 @@ gunicorn==27.0.1
 Werkzeug==3.1.9
 cryptography==51.0.1
 requests
-openai>=3.72.0
+openai>=3.76.1
 langchain>=1.7.1
 langchain-openai>=1.8.11
